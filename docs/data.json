@@ -18,30 +18,36 @@
           },
           {
             "name": "日経平均",
-            "current_price": 60265.6796875,
-            "return_rate": -0.5769342305545822,
-            "position_1y": 45.064061514376
+            "current_price": 60245.0390625,
+            "return_rate": -0.610986019691262,
+            "position_1y": 44.97035491286652
           },
           {
             "name": "日経平均先物",
-            "current_price": 60955.0,
-            "return_rate": 0.016408236934939424,
-            "position_1y": 47.162645218945485
+            "current_price": 60735.0,
+            "return_rate": -0.3445729756337723,
+            "position_1y": 46.179624664879356
+          },
+          {
+            "name": "S&P 500",
+            "current_price": 7430.93017578125,
+            "return_rate": 0.7114001711992834,
+            "position_1y": 73.69865915537711
           },
           {
             "name": "米ドル/円",
-            "current_price": 161.8939971923828,
-            "return_rate": 0.05252578785146511,
-            "position_1y": 82.7359390022612
+            "current_price": 161.8090057373047,
+            "return_rate": 0.12376304230481416,
+            "position_1y": 81.99111831416457
           },
           {
             "name": "ビットコイン",
-            "current_price": 49313.58984375,
-            "return_rate": 4.925243662797474,
-            "position_1y": 11.677124925386998
+            "current_price": 48903.3984375,
+            "return_rate": -0.5775810496808309,
+            "position_1y": 10.916257077094812
           }
         ],
-        "image_url": "./chart_1D.png?t=1798173817"
+        "image_url": "./chart_1D.png?t=1798260034"
       },
       "1W": {
         "stats": [
@@ -59,30 +65,36 @@
           },
           {
             "name": "日経平均",
-            "current_price": 60265.6796875,
-            "return_rate": -0.3582398326164582,
-            "position_1y": 45.064061514376
+            "current_price": 60245.0390625,
+            "return_rate": -0.39236652324070587,
+            "position_1y": 44.97035491286652
           },
           {
             "name": "日経平均先物",
-            "current_price": 60955.0,
-            "return_rate": -0.8861788617886224,
-            "position_1y": 47.162645218945485
+            "current_price": 60735.0,
+            "return_rate": -1.2439024390243913,
+            "position_1y": 46.179624664879356
+          },
+          {
+            "name": "S&P 500",
+            "current_price": 7430.93017578125,
+            "return_rate": 1.7750203903879935,
+            "position_1y": 73.69865915537711
           },
           {
             "name": "米ドル/円",
-            "current_price": 161.8939971923828,
-            "return_rate": 0.24644262997362,
-            "position_1y": 82.7359390022612
+            "current_price": 161.8090057373047,
+            "return_rate": 0.193815039245826,
+            "position_1y": 81.99111831416457
           },
           {
             "name": "ビットコイン",
-            "current_price": 49313.58984375,
-            "return_rate": 7.900521405096317,
-            "position_1y": 11.677124925386998
+            "current_price": 48903.3984375,
+            "return_rate": 3.946191922594422,
+            "position_1y": 10.916257077094812
           }
         ],
-        "image_url": "./chart_1W.png?t=1798173818"
+        "image_url": "./chart_1W.png?t=1798260035"
       },
       "1M": {
         "stats": [
@@ -100,30 +112,36 @@
           },
           {
             "name": "日経平均",
-            "current_price": 60265.6796875,
-            "return_rate": 5.7077110443834345,
-            "position_1y": 45.064061514376
+            "current_price": 60245.0390625,
+            "return_rate": 4.775511327101589,
+            "position_1y": 44.97035491286652
           },
           {
             "name": "日経平均先物",
-            "current_price": 60955.0,
-            "return_rate": 6.295230621675829,
-            "position_1y": 47.162645218945485
+            "current_price": 60735.0,
+            "return_rate": 5.911587758305004,
+            "position_1y": 46.179624664879356
+          },
+          {
+            "name": "S&P 500",
+            "current_price": 7430.93017578125,
+            "return_rate": 3.454796026711282,
+            "position_1y": 73.69865915537711
           },
           {
             "name": "米ドル/円",
-            "current_price": 161.8939971923828,
-            "return_rate": 1.6526251667801306,
-            "position_1y": 82.7359390022612
+            "current_price": 161.8090057373047,
+            "return_rate": 1.6292494168758997,
+            "position_1y": 81.99111831416457
           },
           {
             "name": "ビットコイン",
-            "current_price": 49313.58984375,
-            "return_rate": -18.325504102752323,
-            "position_1y": 11.677124925386998
+            "current_price": 48903.3984375,
+            "return_rate": -19.160869306368856,
+            "position_1y": 10.916257077094812
           }
         ],
-        "image_url": "./chart_1M.png?t=1798173818"
+        "image_url": "./chart_1M.png?t=1798260035"
       },
       "1Y": {
         "stats": [
@@ -141,30 +159,36 @@
           },
           {
             "name": "日経平均",
-            "current_price": 60265.6796875,
-            "return_rate": 19.556284471785347,
-            "position_1y": 45.064061514376
+            "current_price": 60245.0390625,
+            "return_rate": 19.51533717894851,
+            "position_1y": 44.97035491286652
           },
           {
             "name": "日経平均先物",
-            "current_price": 60955.0,
-            "return_rate": 20.167570231641196,
-            "position_1y": 47.162645218945485
+            "current_price": 60735.0,
+            "return_rate": 19.733859043863976,
+            "position_1y": 46.179624664879356
+          },
+          {
+            "name": "S&P 500",
+            "current_price": 7430.93017578125,
+            "return_rate": 7.229358964304922,
+            "position_1y": 73.69865915537711
           },
           {
             "name": "米ドル/円",
-            "current_price": 161.8939971923828,
-            "return_rate": 3.7183682431051857,
-            "position_1y": 82.7359390022612
+            "current_price": 161.8090057373047,
+            "return_rate": 3.663917953482443,
+            "position_1y": 81.99111831416457
           },
           {
             "name": "ビットコイン",
-            "current_price": 49313.58984375,
-            "return_rate": -43.47024063215926,
-            "position_1y": 11.677124925386998
+            "current_price": 48903.3984375,
+            "return_rate": -43.98327883912984,
+            "position_1y": 10.916257077094812
           }
         ],
-        "image_url": "./chart_1Y.png?t=1798173818"
+        "image_url": "./chart_1Y.png?t=1798260035"
       }
     },
     "analysis": [
@@ -172,6 +196,6 @@
       "実物資産（ゴールド・原油）などの安全資産へのシフトが顕著。",
       "ドル高円安の進行から、米国株よりも日本株に資金が流入しやすい環境を形成。"
     ],
-    "last_updated": "2026-12-25 04:43:38"
+    "last_updated": "2026-12-26 04:40:35"
   }
 }
